@@ -1,0 +1,25 @@
+{
+  "clauses": [
+    {
+      "boundary_cases": "For one outcome both bounds and the entropy are zero. Four and eight outcomes give two and three bits.",
+      "clause": "outcomeMinEntropyRange",
+      "conclusion": "Taking negative logarithms gives the interval. Equality at the average forces all entries equal and equality at one forces a point mass.",
+      "definitions": "The finite supremum is a maximum and the negative natural logarithm is divided by the logarithm of two.",
+      "dependencies": "Finite sums, attainment and strict increase of the logarithm on positive inputs suffice.",
+      "hypotheses": "Normalization gives a positive maximum at least the reciprocal of the cardinality. Nonnegativity bounds it by one.",
+      "nonvacuity": "Uniform and concentrated mass functions exist on every permitted finite type.",
+      "quantifiers": "All finite nonempty outcome types with normalized nonnegative real mass functions are quantified.",
+      "scope_and_credit": "Section IV.A equations 16 and 17 give the binary cases. The proposed common finite generalization includes both and is explicit in both languages. The first reference locates the recalled ranges.",
+      "verdict": "matches"
+    }
+  ],
+  "disposition": "supported",
+  "omitted_source_clauses": [],
+  "proposal_digest": "9fe1d3dd26c22bc3f9cf04be912bbd318056f3e453712314d30e9e2766cc0b17",
+  "repository": "lean4human/L4H-20261222-025125-A8B9-OutcomeMinEntropyRange",
+  "reviewer_operation": "site-review-bcaR0g-SifeH3BdaFT9th8wmrZUwDi_L6BdA74ocesY",
+  "schema": "mathesis.paper-target-audit.v1",
+  "source_completeness_argument": "All finite nonempty outcome types with normalized nonnegative real mass functions are quantified. The finite supremum is a maximum and the negative natural logarithm is divided by the logarithm of two. Normalization gives a positive maximum at least the reciprocal of the cardinality. Nonnegativity bounds it by one. Taking negative logarithms gives the interval. Equality at the average forces all entries equal and equality at one forces a point mass.",
+  "source_digest": "c2d0e8a1286e4b192002d3cf1d3c21c54e891298de4de1d101527e2b8ef90300",
+  "target_id": "proposition"
+}
