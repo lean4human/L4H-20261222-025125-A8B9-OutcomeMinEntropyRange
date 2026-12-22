@@ -9,5 +9,35 @@
   "harness_revision": "1380b21ebd6fb5b4bdfead5e585487f932178f23",
   "repository": "lean4human/L4H-20261222-025125-A8B9-OutcomeMinEntropyRange",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "written-result",
+      "state": "preparing",
+      "target_digest": "2d6b2a1a0fbf87bc948a2d476608e91b19d31f4b5df7b0e659c949b329d51a0e",
+      "source": {
+        "revision": "efd2bbaa0597c4d609176eaaee8ddae9351674cc",
+        "path": "README.md",
+        "sha256": "c2d0e8a1286e4b192002d3cf1d3c21c54e891298de4de1d101527e2b8ef90300",
+        "authors": [
+          "Francesco Carli",
+          "Dario Melegari",
+          "Paolo Solinas"
+        ],
+        "locator": "Page 6, Section IV.A, Equations (16) and (17) and the range paragraphs",
+        "prior_credit": "The source recalls the standard min-entropy and its finite outcome ranges. The independent proof treats the common finite-cardinality statement and both equality cases."
+      },
+      "reading": {
+        "en": {
+          "statement": "For any nonempty finite outcome type with a nonnegative probability mass function summing to one, its min-entropy lies between zero and the base-two logarithm of the number of outcomes. It is zero exactly when an outcome has probability one, and takes the upper bound exactly for the uniform distribution. In particular the two- and three-time binary ranges are zero to two and zero to three bits.",
+          "title": "Range and equality cases for outcome min-entropy",
+          "value": "The two displayed min-entropy definitions use the same finite probability formula and their sharp endpoints are stated explicitly."
+        },
+        "zh": {
+          "statement": "对任意非空有限结果类型及非负归一概率质量函数，最小熵介于零与结果数目的二为底对数之间。最小熵为零当且仅当某结果概率为一，达到上界当且仅当分布均匀。特别地，两时刻与三时刻二元结果范围分别为零至二比特、零至三比特。",
+          "title": "结果最小熵的范围与等号条件",
+          "value": "逐项核验原文中随机性下界及取等条件。"
+        }
+      }
+    }
+  }
 }
