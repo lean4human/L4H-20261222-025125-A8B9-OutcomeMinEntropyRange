@@ -1,0 +1,77 @@
+{
+  "clauses": [
+    {
+      "excerpt": "This quantity lies between 0 and 3 bits per sequence, with the upper bound reached by a uniform distribution over the eight possible strings.",
+      "id": "outcomeMinEntropyRange",
+      "lean_fragment": "def wishpool_target_prop : Prop :=\n  ∀ (Ω : Type) [Fintype Ω] [Nonempty Ω] (p : Ω → ℝ),\n    (∀ a, 0 ≤ p a) → (∑ a, p a) = 1 →\n    (0 ≤ outcomeMinEntropy p ∧ outcomeMinEntropy p ≤ Real.log (Fintype.card Ω) / Real.log 2) ∧\n    (outcomeMinEntropy p = 0 ↔ ∃ a, p a = 1) ∧\n    (outcomeMinEntropy p = Real.log (Fintype.card Ω) / Real.log 2 ↔\n      ∀ a, p a = 1 / (Fintype.card Ω : ℝ))",
+      "source": "README.md"
+    }
+  ],
+  "environment": {
+    "lean_toolchain": "leanprover/lean4:v4.35.0",
+    "mathlib_revision": "56a005855ea17e0b0958f73ec801ae140b0a1679"
+  },
+  "kind": "written-result",
+  "producer_operation": "site-publication-efd2bbaa0597c4d609176eaaee8ddae9351674cc",
+  "reading": {
+    "en": {
+      "contribution": "Independent Lean proof using the finite maximum, its attaining index, the average bound and strict monotonicity of logarithm.",
+      "credit": "The source recalls the standard min-entropy and its finite outcome ranges. The independent proof treats the common finite-cardinality statement and both equality cases.",
+      "motivation": "The two displayed min-entropy definitions use the same finite probability formula and their sharp endpoints are stated explicitly.",
+      "statement": "For any nonempty finite outcome type with a nonnegative probability mass function summing to one, its min-entropy lies between zero and the base-two logarithm of the number of outcomes. It is zero exactly when an outcome has probability one, and takes the upper bound exactly for the uniform distribution. In particular the two- and three-time binary ranges are zero to two and zero to three bits.",
+      "title": "Range and equality cases for outcome min-entropy"
+    },
+    "zh": {
+      "contribution": "独立 Lean 证明使用有限最大值、平均值下界及对数严格单调性。",
+      "credit": "保留源论文及其所引用先前工作的归属。",
+      "motivation": "对固定测量协议的概率与熵结论进行严格核验。",
+      "statement": "对任意非空有限结果类型及非负归一概率质量函数，最小熵介于零与结果数目的二为底对数之间。最小熵为零当且仅当某结果概率为一，达到上界当且仅当分布均匀。特别地，两时刻与三时刻二元结果范围分别为零至二比特、零至三比特。",
+      "title": "结果最小熵的范围与等号条件"
+    }
+  },
+  "repository": "lean4human/L4H-20261222-025125-A8B9-OutcomeMinEntropyRange",
+  "review_scope": {
+    "boundary_cases": "All positive finite cardinalities, including one, and all distributions with zero entries.",
+    "correspondence": {
+      "conclusion": "For any nonempty finite outcome type with a nonnegative probability mass function summing to one, its min-entropy lies between zero and the base-two logarithm of the number of outcomes. It is zero exactly when an outcome has probability one, and takes the upper bound exactly for the uniform distribution. In particular the two- and three-time binary ranges are zero to two and zero to three bits.",
+      "correspondence": "The product of two or three binary types has respectively four or eight elements, so the general logarithmic range gives the source ranges. The equality cases formalize certainty and uniformity.",
+      "definitions": "The nonempty finite outcome type is arbitrary. The maximum probability is the finite supremum of the normalized nonnegative mass function. Min-entropy is its negative base-two logarithm.",
+      "hypotheses": "The nonempty finite outcome type is arbitrary. The maximum probability is the finite supremum of the normalized nonnegative mass function. Min-entropy is its negative base-two logarithm.",
+      "reviewer": "site-review-bcaR0g-SifeH3BdaFT9th8wmrZUwDi_L6BdA74ocesY",
+      "scope": "Page 6, Section IV.A, Equations (16) and (17) and the range paragraphs",
+      "source_statement": "For any nonempty finite outcome type with a nonnegative probability mass function summing to one, its min-entropy lies between zero and the base-two logarithm of the number of outcomes. It is zero exactly when an outcome has probability one, and takes the upper bound exactly for the uniform distribution. In particular the two- and three-time binary ranges are zero to two and zero to three bits."
+    },
+    "dependencies": "Finite probability sums, the real logarithm and square root, and for the qubit targets real Bloch rotations.",
+    "domains": "The nonempty finite outcome type is arbitrary. The maximum probability is the finite supremum of the normalized nonnegative mass function. Min-entropy is its negative base-two logarithm.",
+    "nonvacuity": "A point mass gives zero and the uniform mass function gives the upper endpoint for every positive cardinality.",
+    "preparer": "site-publication-efd2bbaa0597c4d609176eaaee8ddae9351674cc",
+    "reviewer": "site-review-bcaR0g-SifeH3BdaFT9th8wmrZUwDi_L6BdA74ocesY",
+    "source_sha256": "c2d0e8a1286e4b192002d3cf1d3c21c54e891298de4de1d101527e2b8ef90300",
+    "target_digest": "2d6b2a1a0fbf87bc948a2d476608e91b19d31f4b5df7b0e659c949b329d51a0e"
+  },
+  "schema": "mathesis.paper-target-proposal.v1",
+  "source": {
+    "authors": [
+      "Francesco Carli",
+      "Dario Melegari",
+      "Paolo Solinas"
+    ],
+    "locator": "Page 6, Section IV.A, Equations (16) and (17) and the range paragraphs",
+    "path": "README.md",
+    "prior_credit": "The source recalls the standard min-entropy and its finite outcome ranges. The independent proof treats the common finite-cardinality statement and both equality cases.",
+    "revision": "efd2bbaa0597c4d609176eaaee8ddae9351674cc",
+    "sha256": "c2d0e8a1286e4b192002d3cf1d3c21c54e891298de4de1d101527e2b8ef90300"
+  },
+  "source_digest": "c2d0e8a1286e4b192002d3cf1d3c21c54e891298de4de1d101527e2b8ef90300",
+  "sources": {
+    "README.md": {
+      "sha256": "c2d0e8a1286e4b192002d3cf1d3c21c54e891298de4de1d101527e2b8ef90300"
+    }
+  },
+  "target": {
+    "lean": "import Mathlib\n\nopen scoped BigOperators\n\nnoncomputable def outcomeGuess {Ω : Type} [Fintype Ω] [Nonempty Ω] (p : Ω → ℝ) : ℝ :=\n  Finset.univ.sup' Finset.univ_nonempty p\n\nnoncomputable def outcomeMinEntropy {Ω : Type} [Fintype Ω] [Nonempty Ω] (p : Ω → ℝ) : ℝ :=\n  -Real.log (outcomeGuess p) / Real.log 2\n\ndef wishpool_target_prop : Prop :=\n  ∀ (Ω : Type) [Fintype Ω] [Nonempty Ω] (p : Ω → ℝ),\n    (∀ a, 0 ≤ p a) → (∑ a, p a) = 1 →\n    (0 ≤ outcomeMinEntropy p ∧ outcomeMinEntropy p ≤ Real.log (Fintype.card Ω) / Real.log 2) ∧\n    (outcomeMinEntropy p = 0 ↔ ∃ a, p a = 1) ∧\n    (outcomeMinEntropy p = Real.log (Fintype.card Ω) / Real.log 2 ↔\n      ∀ a, p a = 1 / (Fintype.card Ω : ℝ))\n",
+    "state": "preparing",
+    "target_digest": "2d6b2a1a0fbf87bc948a2d476608e91b19d31f4b5df7b0e659c949b329d51a0e"
+  },
+  "target_id": "proposition"
+}

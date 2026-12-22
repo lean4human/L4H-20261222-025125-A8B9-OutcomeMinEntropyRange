@@ -12,20 +12,6 @@
   "targets": {
     "proposition": {
       "kind": "written-result",
-      "state": "preparing",
-      "target_digest": "2d6b2a1a0fbf87bc948a2d476608e91b19d31f4b5df7b0e659c949b329d51a0e",
-      "source": {
-        "revision": "efd2bbaa0597c4d609176eaaee8ddae9351674cc",
-        "path": "README.md",
-        "sha256": "c2d0e8a1286e4b192002d3cf1d3c21c54e891298de4de1d101527e2b8ef90300",
-        "authors": [
-          "Francesco Carli",
-          "Dario Melegari",
-          "Paolo Solinas"
-        ],
-        "locator": "Page 6, Section IV.A, Equations (16) and (17) and the range paragraphs",
-        "prior_credit": "The source recalls the standard min-entropy and its finite outcome ranges. The independent proof treats the common finite-cardinality statement and both equality cases."
-      },
       "reading": {
         "en": {
           "statement": "For any nonempty finite outcome type with a nonnegative probability mass function summing to one, its min-entropy lies between zero and the base-two logarithm of the number of outcomes. It is zero exactly when an outcome has probability one, and takes the upper bound exactly for the uniform distribution. In particular the two- and three-time binary ranges are zero to two and zero to three bits.",
@@ -37,7 +23,45 @@
           "title": "结果最小熵的范围与等号条件",
           "value": "逐项核验原文中随机性下界及取等条件。"
         }
-      }
+      },
+      "review": {
+        "boundary_cases": "All positive finite cardinalities, including one, and all distributions with zero entries.",
+        "correspondence": {
+          "conclusion": "For any nonempty finite outcome type with a nonnegative probability mass function summing to one, its min-entropy lies between zero and the base-two logarithm of the number of outcomes. It is zero exactly when an outcome has probability one, and takes the upper bound exactly for the uniform distribution. In particular the two- and three-time binary ranges are zero to two and zero to three bits.",
+          "correspondence": "The product of two or three binary types has respectively four or eight elements, so the general logarithmic range gives the source ranges. The equality cases formalize certainty and uniformity.",
+          "definitions": "The nonempty finite outcome type is arbitrary. The maximum probability is the finite supremum of the normalized nonnegative mass function. Min-entropy is its negative base-two logarithm.",
+          "hypotheses": "The nonempty finite outcome type is arbitrary. The maximum probability is the finite supremum of the normalized nonnegative mass function. Min-entropy is its negative base-two logarithm.",
+          "reviewer": "site-review-bcaR0g-SifeH3BdaFT9th8wmrZUwDi_L6BdA74ocesY",
+          "scope": "Page 6, Section IV.A, Equations (16) and (17) and the range paragraphs",
+          "source_statement": "For any nonempty finite outcome type with a nonnegative probability mass function summing to one, its min-entropy lies between zero and the base-two logarithm of the number of outcomes. It is zero exactly when an outcome has probability one, and takes the upper bound exactly for the uniform distribution. In particular the two- and three-time binary ranges are zero to two and zero to three bits."
+        },
+        "dependencies": "Finite probability sums, the real logarithm and square root, and for the qubit targets real Bloch rotations.",
+        "domains": "The nonempty finite outcome type is arbitrary. The maximum probability is the finite supremum of the normalized nonnegative mass function. Min-entropy is its negative base-two logarithm.",
+        "evidence": {
+          "audit_sha256": "5a5ae56c5cf9b628f2fea64b1024599aac11e56756745b7cf6cc741514d65e4e",
+          "owner_pull_request": 1,
+          "proposal_sha256": "9fe1d3dd26c22bc3f9cf04be912bbd318056f3e453712314d30e9e2766cc0b17"
+        },
+        "nonvacuity": "A point mass gives zero and the uniform mass function gives the upper endpoint for every positive cardinality.",
+        "preparer": "site-publication-efd2bbaa0597c4d609176eaaee8ddae9351674cc",
+        "reviewer": "site-review-bcaR0g-SifeH3BdaFT9th8wmrZUwDi_L6BdA74ocesY",
+        "source_sha256": "c2d0e8a1286e4b192002d3cf1d3c21c54e891298de4de1d101527e2b8ef90300",
+        "target_digest": "2d6b2a1a0fbf87bc948a2d476608e91b19d31f4b5df7b0e659c949b329d51a0e"
+      },
+      "source": {
+        "authors": [
+          "Francesco Carli",
+          "Dario Melegari",
+          "Paolo Solinas"
+        ],
+        "locator": "Page 6, Section IV.A, Equations (16) and (17) and the range paragraphs",
+        "path": "README.md",
+        "prior_credit": "The source recalls the standard min-entropy and its finite outcome ranges. The independent proof treats the common finite-cardinality statement and both equality cases.",
+        "revision": "efd2bbaa0597c4d609176eaaee8ddae9351674cc",
+        "sha256": "c2d0e8a1286e4b192002d3cf1d3c21c54e891298de4de1d101527e2b8ef90300"
+      },
+      "state": "ready",
+      "target_digest": "2d6b2a1a0fbf87bc948a2d476608e91b19d31f4b5df7b0e659c949b329d51a0e"
     }
   }
 }
